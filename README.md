@@ -58,3 +58,9 @@ Funciones:
 #### Ejecución:
 ```bash
 ./scripts/backup.sh
+
+## Auditoría de cambios
+
+- Línea modificada: Estado del sistema
+- Versión responsable: a3839e40 
+- Motivo del cambio: Solicitud del responsable de sistemas para poner el portal en MANTENIMIENTO y actualizar aviso
